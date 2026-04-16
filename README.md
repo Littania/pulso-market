@@ -292,9 +292,9 @@ Mainnet addresses will be published post-audit.
 
 ## About
 
-Built by **Dmitriy Chubykin** as the smart contract layer for a prediction market platform targeting Russian-speaking markets. The contracts are part of a larger project that includes a Next.js frontend, Privy authentication, and Supabase indexing — all of which are maintained in separate repositories.
+Built by **Dmitriy Chubykin** as the smart contract layer for a prediction market platform. The contracts are part of a larger project that includes a Next.js frontend, Privy authentication, and Supabase indexing — all of which are maintained in separate repositories.
 
-Background: solo founder, learning Solidity in 2026 to ship audit-ready production contracts. The bug case study above is a real one from this codebase, caught pre-mainnet by the test suite documented here.
+Background: solo founder, learning Solidity since 2025 to ship audit-ready production contracts. The bug case study above is a real one from this codebase, caught pre-mainnet by the test suite documented here.
 
 **Contact:** veriza51@gmail.com
 **GitHub:** [@Littania](https://github.com/Littania)
