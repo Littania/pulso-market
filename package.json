@@ -1,0 +1,24 @@
+{
+  "name": "pulso-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PULSO - Russian-language prediction market on Polygon",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy:amoy": "npx hardhat run scripts/deploy.js --network amoy",
+    "deploy:polygon": "npx hardhat run scripts/deploy.js --network polygon",
+    "verify": "npx hardhat verify --network polygon",
+    "dev": "cd frontend && npm run dev",
+    "bot": "node bot/index.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.6.1",
+    "dotenv": "^16.3.1",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "ethers": "^6.16.0"
+  }
+}
